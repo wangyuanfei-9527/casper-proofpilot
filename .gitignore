@@ -1,0 +1,12 @@
+node_modules/
+.env
+.server.pid
+.chrome-debug.pid
+.chrome-video/
+.chrome-debug/
+assets/*.png
+assets/video/video-renderer.html
+data/receipts/*.local.json
+data/receipts/*.secret.json
+*.log
+.DS_Store

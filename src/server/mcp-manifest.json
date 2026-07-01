@@ -1,0 +1,41 @@
+{
+  "name": "proofpilot-casper-tools",
+  "version": "0.1.0",
+  "description": "MCP-ready tool surface for paid RWA underwriting and Casper receipt anchoring.",
+  "tools": [
+    {
+      "name": "create_payment_quote",
+      "description": "Create an x402-style payment quote for a paid RWA underwriting report.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "assetId": { "type": "string" }
+        },
+        "required": ["assetId"]
+      }
+    },
+    {
+      "name": "run_underwriting_agent",
+      "description": "Run the deterministic underwriting agent after payment proof is provided.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "asset": { "type": "object" },
+          "paymentProof": { "type": "object" }
+        },
+        "required": ["asset", "paymentProof"]
+      }
+    },
+    {
+      "name": "anchor_casper_receipt",
+      "description": "Create a Casper receipt hash and generate the testnet transfer command for live anchoring.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "receiptHash": { "type": "string" }
+        },
+        "required": ["receiptHash"]
+      }
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ProofPilot | Casper RWA Underwriting</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <main class="shell">
+      <aside class="rail">
+        <img class="logo" src="/proofpilot-logo.svg" alt="ProofPilot logo">
+        <nav class="rail-nav" aria-label="Primary">
+          <button class="nav active">Underwrite</button>
+          <button class="nav">Dossiers</button>
+          <button class="nav">Receipts</button>
+        </nav>
+        <section class="rail-brief">
+          <span class="label">Model</span>
+          <strong>Freemium RWA agent</strong>
+          <p>Free screen first. Premium adds a Casper receipt.</p>
+        </section>
+      </aside>
+
+      <section class="workspace">
+        <header class="hero">
+          <div>
+            <p class="label">Casper Agentic Buildathon 2026</p>
+            <h1>Free screen. Paid dossier.</h1>
+          </div>
+          <div class="hero-actions">
+            <button id="run-free" class="button secondary">
+              <span aria-hidden="true">◇</span>
+              Generate free screening
+            </button>
+            <button id="unlock-premium" class="button primary">
+              <span aria-hidden="true">◆</span>
+              Unlock premium dossier
+            </button>
+          </div>
+        </header>
+
+        <section id="activity" class="activity" aria-live="polite">
+          <div>
+            <span class="label">Workflow status</span>
+            <strong id="activity-title">Ready for screening</strong>
+          </div>
+          <p id="activity-copy">Generate the free report first. Premium unlock adds stress cases and a Casper receipt.</p>
+        </section>
+
+        <section class="deal-strip" aria-label="Deal summary">
+          <div>
+            <span class="label">Asset</span>
+            <strong id="asset-title">Loading...</strong>
+          </div>
+          <div>
+            <span class="label">Obligor</span>
+            <strong id="asset-obligor">--</strong>
+          </div>
+          <div>
+            <span class="label">Face value</span>
+            <strong id="asset-amount">--</strong>
+          </div>
+          <div>
+            <span class="label">Maturity</span>
+            <strong id="asset-due">--</strong>
+          </div>
+        </section>
+
+        <section class="layout">
+          <article class="deal-file">
+            <div class="section-head">
+              <div>
+                <span class="label">Deal file</span>
+                <h2>Invoice finance candidate</h2>
+              </div>
+              <span id="file-status" class="status">Ready</span>
+            </div>
+            <dl id="asset-facts" class="facts"></dl>
+          </article>
+
+          <article class="tier-panel">
+            <div class="tier-row active">
+              <div>
+                <span class="label">Free</span>
+                <strong>Screening report</strong>
+                <p>Score, action, top signals, confidence.</p>
+              </div>
+              <span id="free-status" class="status pending">Not run</span>
+            </div>
+            <div class="tier-row">
+              <div>
+                <span class="label">Premium</span>
+                <strong>Dossier and audit receipt</strong>
+                <p>Stress cases, advance policy, Casper anchoring artifact.</p>
+              </div>
+              <span id="premium-status" class="status locked">Locked</span>
+            </div>
+            <pre id="quote-box" class="quote-box"></pre>
+          </article>
+        </section>
+
+        <section class="report-grid">
+          <article class="free-report">
+            <div class="section-head">
+              <div>
+                <span class="label">Free screening</span>
+                <h2 id="decision">Awaiting run</h2>
+              </div>
+              <span id="risk-band" class="status">Unscored</span>
+            </div>
+            <div class="score-row">
+              <div class="score">
+                <span id="risk-score">--</span>
+                <small>risk score</small>
+              </div>
+              <p id="summary" class="summary">A basic report will appear here without payment.</p>
+            </div>
+            <div id="signals" class="signals"></div>
+          </article>
+
+          <article class="premium-report">
+            <div class="section-head">
+              <div>
+                <span class="label">Premium dossier</span>
+                <h2>Policy depth and chain receipt</h2>
+              </div>
+              <span id="receipt-status" class="status locked">Locked</span>
+            </div>
+            <div id="premium-empty" class="premium-empty">
+              <strong>Premium report locked</strong>
+              <p>Run the paid unlock to reveal stress cases, policy rationale, and Casper receipt data.</p>
+            </div>
+            <div id="premium-content" class="premium-content hidden">
+              <section>
+                <h3>Policy rationale</h3>
+                <div id="policy-list" class="rationale-list"></div>
+              </section>
+              <section>
+                <h3>Stress cases</h3>
+                <div id="stress-list" class="stress-list"></div>
+              </section>
+              <section class="receipt-area">
+                <h3>Casper receipt</h3>
+                <pre id="receipt-box"></pre>
+              </section>
+            </div>
+          </article>
+        </section>
+      </section>
+    </main>
+    <script src="/app.js?v=freemium-feedback" type="module"></script>
+  </body>
+</html>

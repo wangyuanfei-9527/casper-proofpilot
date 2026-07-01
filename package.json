@@ -1,0 +1,25 @@
+{
+  "name": "casper-proofpilot",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Agentic RWA underwriting demo with x402-style paid reports and Casper receipt anchoring.",
+  "scripts": {
+    "start": "node src/server/index.mjs",
+    "demo": "node scripts/run-demo.mjs",
+    "video": "node scripts/render-video.mjs",
+    "test": "node scripts/smoke-test.mjs"
+  },
+  "keywords": [
+    "casper",
+    "agentic-ai",
+    "x402",
+    "rwa",
+    "mcp",
+    "hackathon"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  }
+}
